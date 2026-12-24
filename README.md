@@ -20,7 +20,7 @@ An AI-powered mobile application that generates and completes text from a user-p
   </tr>
   <tr>
     <td align="center"><img src="DesignerView.png" alt="AI Text Generator mobile interface in the App Inventor designer" width="280"></td>
-    <td align="center"><img src="Text_generated.png" alt="AI Text Generator displaying generated text on a mobile device" width="280"></td>
+    <td align="center"><img src="Text_generated.PNG" alt="AI Text Generator displaying generated text on a mobile device" width="280"></td>
   </tr>
 </table>
 
@@ -28,7 +28,7 @@ An AI-powered mobile application that generates and completes text from a user-p
 
 The blocks below show how the mobile app validates the prompt, sends a JSON request to the Flask API, processes the response, and handles connection errors.
 
-![MIT App Inventor application logic](Backend_APP.webp)
+![MIT App Inventor application logic](Backend_APP.png)
 
 ## Technologies Used
 
