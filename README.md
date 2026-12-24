@@ -19,8 +19,8 @@ An AI-powered mobile application that generates and completes text from a user-p
     <th>AI-Generated Text</th>
   </tr>
   <tr>
-    <td align="center"><img src="DesignerView.webp" alt="AI Text Generator mobile interface in the App Inventor designer" width="280"></td>
-    <td align="center"><img src="Text_generated.webp" alt="AI Text Generator displaying generated text on a mobile device" width="280"></td>
+    <td align="center"><img src="DesignerView.png" alt="AI Text Generator mobile interface in the App Inventor designer" width="280"></td>
+    <td align="center"><img src="Text_generated.png" alt="AI Text Generator displaying generated text on a mobile device" width="280"></td>
   </tr>
 </table>
 
